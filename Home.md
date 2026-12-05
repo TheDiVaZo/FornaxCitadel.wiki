@@ -2,11 +2,11 @@
 
 Спасибо что заинтересовались плагином
 
-Если вы первый раз зашли на эту страницу, советую начать с [разбора конфигурации](https://github.com/TheDiVaZo/FornaxCitadel/wiki/Config)
+Для начала рекомендую начать с разбора механик и команд.
 
-Также вы можете ознакомится с [командами](https://github.com/TheDiVaZo/FornaxCitadel/wiki/Command) плагина.
+Далее вы можете ознакомится с [конфигурацией](https://github.com/TheDiVaZo/FornaxCitadel/wiki/Config)
 
-Если же вы разработчик, вы можете написать [интеграцию](https://github.com/TheDiVaZo/FornaxCitadel/wiki/API) или посмотреть [существующие](https://github.com/TheDiVaZo/FornaxCitadel/wiki/Addon)
+Если же вы разработчик, вы можете написать [интеграцию используя API](https://github.com/TheDiVaZo/FornaxCitadel/wiki/API) или посмотреть [существующие интеграции](https://github.com/TheDiVaZo/FornaxCitadel/wiki/Addon)
 
 **Зависимости**
 - Paper 26.3
