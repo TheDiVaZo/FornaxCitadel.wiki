@@ -2,7 +2,7 @@
 
 Спасибо что заинтересовались плагином
 
-Для начала рекомендую начать с разбора механик и команд.
+Для начала рекомендую начать с [разбора механик и команд.](https://github.com/TheDiVaZo/FornaxCitadel/wiki/Command)
 
 Далее вы можете ознакомится с [конфигурацией](https://github.com/TheDiVaZo/FornaxCitadel/wiki/Config)
 
